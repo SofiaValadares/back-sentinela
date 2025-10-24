@@ -1,0 +1,28 @@
+<configuration>
+    <property name="LOG_DIR" value="logs"/>
+
+    <!-- Appender exclusivo para logs de usuário -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+    <appender name="USER_CALLS" class="ch.qos.logback.core.FileAppender">
+        <file>${LOG_DIR}/user-calls.log</file>
+        <append>true</append>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Logger dedicado -->
+    <logger name="user.calls" level="INFO" additivity="false">
+        <appender-ref ref="USER_CALLS"/>
+    </logger>
+
+</configuration>

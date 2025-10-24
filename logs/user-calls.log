@@ -1,0 +1,139 @@
+2025-10-14 09:23:43.318 INFO  user.calls - user_call timestamp=2025-10-14T12:23:43.318504900Zmethod=POST path=/sentinela/api/prevision status=200 duration_ms=780 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184,
+  "numberDaysNoRain" : 10
+}
+ responseBody=BAIXO
+2025-10-14 09:25:31.555 INFO  user.calls - user_call timestamp=2025-10-14T12:25:31.555787300Zmethod=POST path=/sentinela/api/prevision status=200 duration_ms=555 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184,
+  "numberDaysNoRain" : 10
+}
+ responseBody=BAIXO
+2025-10-14 09:26:15.660 INFO  user.calls - user_call timestamp=2025-10-14T12:26:15.660433700Zmethod=POST path=/sentinela/api/prevision status=200 duration_ms=605 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184,
+  "numberDaysNoRain" : 10
+}
+ responseBody=BAIXO
+2025-10-14 09:29:02.812 INFO  user.calls - user_call timestamp=2025-10-14T12:29:02.812257200Zmethod=POST path=/sentinela/api/prevision status=200 duration_ms=517 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184,
+  "numberDaysNoRain" : 10
+}
+ responseBody=BAIXO
+2025-10-14 09:29:12.687 INFO  user.calls - user_call timestamp=2025-10-14T12:29:12.687523100Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=37 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody=
+2025-10-22 13:17:27.296 INFO  user.calls - user_call timestamp=2025-10-22T16:17:27.296854900Zmethod=POST path=/sentinela/api/prevision status=500 duration_ms=410 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184,
+  "numberDaysNoRain" : 10
+}
+ responseBody={
+  "status" : 500,
+  "error" : "Internal Server Error",
+  "message" : "Erro ao executar a operação",
+  "path" : "/sentinela/api/prevision",
+  "details" : null,
+  "timestamp" : "2025-10-22T16:17:27.227592700Z"
+}
+2025-10-22 13:18:53.619 INFO  user.calls - user_call timestamp=2025-10-22T16:18:53.619641900Zmethod=POST path=/sentinela/api/prevision status=500 duration_ms=413 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184,
+  "numberDaysNoRain" : 10
+}
+ responseBody={
+  "status" : 500,
+  "error" : "Internal Server Error",
+  "message" : "Erro ao executar a operação",
+  "path" : "/sentinela/api/prevision"
+}
+2025-10-22 13:22:31.127 INFO  user.calls - user_call timestamp=2025-10-22T16:22:31.127878300Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=19 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "status" : 400,
+  "error" : "Validation Error",
+  "message" : "Dados de entrada inválidos",
+  "path" : "/sentinela/api/prevision"
+}
+2025-10-22 13:32:33.036 INFO  user.calls - user_call timestamp=2025-10-22T16:32:33.036232600Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=298 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "status" : 400,
+  "error" : "Validation Error",
+  "message" : "Dados de entrada inválidos",
+  "path" : "/sentinela/api/prevision",
+  "details" : {
+    "numberDaysNoRain" : "error.prevision.numberDaysNoRain.mandatory"
+  }
+}
+2025-10-23 08:08:58.603 INFO  user.calls - user_call timestamp=2025-10-23T11:08:58.603413200Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=927 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "status" : 400,
+  "error" : "Validation Error",
+  "message" : "Dados de entrada inválidos",
+  "path" : "/sentinela/api/prevision",
+  "details" : {
+    "numberDaysNoRain" : "error.prevision.numberDaysNoRain.mandatory"
+  }
+}
+2025-10-23 08:10:26.347 INFO  user.calls - user_call timestamp=2025-10-23T11:10:26.347075200Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=529 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "numberDaysNoRain" : "\"numberDaysNoRain is a mandatory parameter\""
+}
+2025-10-23 08:13:18.711 INFO  user.calls - user_call timestamp=2025-10-23T11:13:18.711780900Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=627 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "numberDaysNoRain" : "\"numberDaysNoRain is a mandatory parameter\""
+}
+2025-10-23 08:18:53.283 INFO  user.calls - user_call timestamp=2025-10-23T11:18:53.283223500Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=430 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "numberDaysNoRain" : "\"numberDaysNoRain is a mandatory parameter\""
+}
+2025-10-23 08:22:02.833 INFO  user.calls - user_call timestamp=2025-10-23T11:22:02.833477500Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=936 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "numberDaysNoRain" : "\"numberDaysNoRain is a mandatory parameter\""
+}
+2025-10-23 08:22:59.228 INFO  user.calls - user_call timestamp=2025-10-23T11:22:59.228034300Zmethod=POST path=/sentinela/api/prevision status=400 duration_ms=569 requestBody=
+{
+  "latitude" : -5.3308,
+  "longitude" : -39.3184
+}
+ responseBody={
+  "numberDaysNoRain" : "não deve ser nulo"
+}
